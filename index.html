@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ICCB 48 – Übersicht Vorträge (Mitschrift)</title>
+  <style>
+    :root{
+      --bg:#f6f8fb;
+      --card:#ffffff;
+      --text:#1f2937;
+      --muted:#6b7280;
+      --border:#e5e7eb;
+      --accent:#2563eb;
+      --accent2:#0ea5e9;
+      --ok:#16a34a;
+      --warn:#f59e0b;
+    }
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--text);
+      background:var(--bg);
+      line-height:1.45;
+    }
+    header{
+      padding:28px 18px 12px;
+      max-width:1100px;
+      margin:0 auto;
+    }
+    h1{
+      margin:0 0 6px;
+      font-size:24px;
+      letter-spacing:.2px;
+    }
+    .meta{
+      color:var(--muted);
+      font-size:13px;
+    }
+    .container{
+      max-width:1100px;
+      margin:0 auto;
+      padding:10px 18px 40px;
+    }
+    .card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:12px;
+      box-shadow: 0 1px 2px rgba(0,0,0,.03);
+      overflow:hidden;
+      margin:12px 0;
+    }
+    details{
+      padding:0;
+    }
+    summary{
+      list-style:none;
+      cursor:pointer;
+      padding:14px 16px;
+      display:flex;
+      align-items:flex-start;
+      gap:12px;
+      user-select:none;
+    }
+    summary::-webkit-details-marker { display:none; }
+    .badge{
+      font-size:12px;
+      border:1px solid var(--border);
+      border-radius:999px;
+      padding:3px 10px;
+      color:var(--muted);
+      white-space:nowrap;
+      margin-top:1px;
+    }
+    .badge.accent{ border-color:rgba(37,99,235,.25); color:var(--accent); }
+    .badge.green{ border-color:rgba(22,163,74,.25); color:var(--ok); }
+    .badge.orange{ border-color:rgba(245,158,11,.30); color:var(--warn); }
+    .title-wrap{
+      flex:1;
+      min-width:0;
+    }
+    .talk-title{
+      font-weight:650;
+      margin:0;
+      font-size:16px;
+    }
+    .talk-sub{
+      margin:3px 0 0;
+      color:var(--muted);
+      font-size:13px;
+    }
+    .content{
+      border-top:1px solid var(--border);
+      padding:14px 16px 16px;
+    }
+    h3{
+      margin:14px 0 6px;
+      font-size:14px;
+      color:#111827;
+    }
+    ul{ margin:6px 0 0 18px; }
+    li{ margin:4px 0; }
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:10px;
+    }
+    .callout{
+      border:1px dashed var(--border);
+      border-radius:10px;
+      padding:10px 12px;
+      background:#fafbff;
+      color:var(--text);
+      font-size:13px;
+    }
+    .footer-note{
+      margin-top:18px;
+      color:var(--muted);
+      font-size:12px;
+    }
+    .toolbar{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      margin:12px 0 0;
+    }
+    .btn{
+      border:1px solid var(--border);
+      background:var(--card);
+      padding:8px 10px;
+      border-radius:10px;
+      cursor:pointer;
+      font-size:13px;
+    }
+    .btn:hover{ border-color:#cbd5e1; }
+    @media (min-width: 900px){
+      .grid{ grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+<header>
+  <h1>48. ICCB Mitgliederversammlung – Mitschrift (Vorträge)</h1>
+  <div class="meta">
+    Stand: aus deinen Notizen (ohne Ergänzungen) • Format: Accordion pro Vortrag
+  </div>
+
+  <div class="toolbar">
+    <button class="btn" onclick="openAll()">Alle öffnen</button>
+    <button class="btn" onclick="closeAll()">Alle schließen</button>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- 1) OVAG KI-Strategie -->
+  <div class="card">
+    <details>
+      <summary>
+        <span class="badge accent">OVAG</span>
+        <div class="title-wrap">
+          <p class="talk-title">KI-Strategie der OVAG-Gruppe</p>
+          <p class="talk-sub">Definition, Governance, Competence Center, Schulung, Datenqualität, Use Cases</p>
+        </div>
+      </summary>
+      <div class="content">
+        <div class="grid">
+          <div>
+            <h3>Ausgangslage & Definition</h3>
+            <ul>
+              <li>Derzeit keine allgemeine oder wissenschaftliche Definition für KI; OVAG hat eine interne Definition entwickelt.</li>
+              <li>Schwerpunkte der KI-Strategie: Chancen & Ziele, Prinzipien, Risiken & Rahmen.</li>
+              <li>Grundsatz: Mitarbeitende treffen Entscheidungen; KI ist Hilfsmittel.</li>
+              <li>Akzeptanz der Mitarbeitenden ist wichtig.</li>
+              <li>OVAG-IT entwickelt keine KI; Strategie wurde durch IT entwickelt.</li>
+            </ul>
+
+            <h3>Leitplanken / Nutzungsvorgaben</h3>
+            <ul>
+              <li>Öffentlich zugängliche KI darf nicht mit internen Daten verwendet werden.</li>
+              <li>Für unternehmensinterne Daten dürfen nur freigegebene KI-Systeme genutzt werden (aktuell: Copilot Chat).</li>
+              <li>KI darf erst verwendet werden, wenn KI freigegeben ist <em>und</em> Mitarbeitende in der Nutzung geschult wurden.</li>
+            </ul>
+
+            <h3>Use Case Vorgehen</h3>
+            <ul>
+              <li>KI-Anwendungsfälle werden als Proof of Concept beschrieben.</li>
+              <li>Auf Basis des PoC wird entschieden, ob Umsetzung erfolgt.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Governance & Compliance</h3>
+            <ul>
+              <li>Zentrale Dokumentation freigegebener Systeme in der IT.</li>
+              <li>Gemeinsame Bewertung mit Datenschutz-Teams.</li>
+              <li>Risikoanalyse auf Basis der KI-Risikoklassen des EU AI Act.</li>
+            </ul>
+
+            <h3>Steuerungsgremium</h3>
+            <ul>
+              <li>KI-Steuerungsgremium etabliert.</li>
+              <li>Entscheidet über Koordination von KI-Aktivitäten und Budgets bei Einführungen.</li>
+              <li>Bewertung aller KI-Use Cases.</li>
+              <li>Zusammensetzung: Geschäftsführer, IT, Betriebsrat, zwei Abteilungsleiter.</li>
+            </ul>
+
+            <h3>KI Competence Center</h3>
+            <ul>
+              <li>KI Competence Center zur Beratung der Fachbereiche bei Nutzung, Einführung und Fragen.</li>
+              <li>Derzeit 2 Personen (Pflege lokal gehosteter KI, Erstellung Schulungsunterlagen); geplant Ausbau auf 5 Personen.</li>
+              <li>KI Competence Center ist in der IT angesiedelt.</li>
+            </ul>
+
+            <h3>Schulung / Organisation</h3>
+            <ul>
+              <li>Führungskräfte müssen Ziele der KI-Strategie für ihren Bereich adaptieren und umsetzen.</li>
+              <li>Alle Mitarbeitenden werden geschult und für Risiken sensibilisiert.</li>
+              <li>Neue Mitarbeitende werden direkt geschult; Stellen werden ggf. so beschrieben, dass KI Know-how erforderlich ist.</li>
+              <li>Abteilungsleiter sollen 15-min Präsentation zu KI-Potenzialen der Abteilung erstellen und vor der Geschäftsleitung präsentieren.</li>
+            </ul>
+
+            <h3>Daten</h3>
+            <ul>
+              <li>Daten sind Grundlage der KI.</li>
+              <li>Es wurde festgestellt, dass Datenqualität verbessert werden muss.</li>
+              <li>Verbesserung der Datenqualität soll künftig auch durch das KI Competence Center unterstützt werden.</li>
+            </ul>
+
+            <h3>Technik & Use Cases</h3>
+            <ul>
+              <li>Selbst gehosteter KI-Chatbot in Azure Cloud auf Basis von ChatGPT (intern nutzbar).</li>
+              <li>Aktuelle Projekte: Gremienrecherche, E-Mail-Klassifizierung, Kundenwertanalyse, Schulungsassistent.</li>
+              <li>Weitere Projekte: KI-Unterstützung im EVI CRM, KI-Schnittstelle zum Intranet.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Merksätze (aus Notizen):</strong>
+          <ul>
+            <li>Public KI + interne Daten = verboten.</li>
+            <li>Interne Daten nur über freigegebene Systeme (aktuell Copilot Chat).</li>
+            <li>Nutzung erst nach Schulung.</li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <!-- 2) Benchmark n8n -->
+  <div class="card">
+    <details>
+      <summary>
+        <span class="badge orange">Benchmark</span>
+        <div class="title-wrap">
+          <p class="talk-title">Erfahrungen aus anderen Stadtwerken (n8n)</p>
+          <p class="talk-sub">Tool-Hinweis aus dem Austausch</p>
+        </div>
+      </summary>
+      <div class="content">
+        <ul>
+          <li>n8n wird bei Stadtwerke Düren und WVV Würzburg genutzt.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <!-- 3) DSC Klärungsmanagement -->
+  <div class="card">
+    <details>
+      <summary>
+        <span class="badge accent">DSC</span>
+        <div class="title-wrap">
+          <p class="talk-title">KI-basiertes Klärungsmanagement (Utilities) – DSC</p>
+          <p class="talk-sub">Pilot, 24h Lieferantenwechsel, Historie nutzen, Docker (BTP/On-Prem), UMAP</p>
+        </div>
+      </summary>
+      <div class="content">
+        <h3>Kontext & Motivation</h3>
+        <ul>
+          <li>Untertitel: optimierte Abarbeitung von Klärfällen aus der Utilities-Branche.</li>
+          <li>DSC ist SAP-IT-Dienstleister für die Energiewirtschaft (Fokus S/4HANA Utilities).</li>
+          <li>Projekt ist ein Pilotprojekt.</li>
+          <li>Motivation: aufkommende Klärfälle im 24h-Lieferantenwechselprozess.</li>
+          <li>Ziel: historische Daten nutzen, um hohe Zahl an Klärfällen KI-gestützt zu beheben.</li>
+        </ul>
+
+        <h3>Funktion / Zielbild</h3>
+        <ul>
+          <li>Sachbearbeitende erhalten Lösungsvorschläge zur Bearbeitung von Klärfällen.</li>
+          <li>KI kategorisiert Klärfälle, ob diese automatisiert bearbeitet werden können.</li>
+          <li>Ziel: massenhafte Abschließung von Klärfällen bei gleichen Datenmustern.</li>
+          <li>Zusätzlich: Automatisierung und Vermeidung von Klärfällen.</li>
+        </ul>
+
+        <h3>Warum nicht ChatGPT?</h3>
+        <ul>
+          <li>Unklar, wo Daten hingehen.</li>
+          <li>Sehr großes Modell für spezifischen Use Case.</li>
+          <li>Historie der Klärfälle ist für Folgevorschläge am wichtigsten.</li>
+          <li>Modell wurde auf eigener Datenbasis trainiert.</li>
+        </ul>
+
+        <h3>Wie starten?</h3>
+        <ul>
+          <li>Quickstart-Paket von DSC mit 11 Schritten.</li>
+        </ul>
+
+        <h3>Visualisierung</h3>
+        <ul>
+          <li>Datenvisualisierung via UMAP.</li>
+        </ul>
+
+        <h3>Betrieb / Deployment</h3>
+        <ul>
+          <li>Tool läuft im Docker-Container.</li>
+          <li>Deployment in SAP BTP oder im eigenen Rechenzentrum.</li>
+          <li>Es werden nur eigene Datensätze genutzt.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <!-- 4) SAP Updates Utilities -->
+  <div class="card">
+    <details>
+      <summary>
+        <span class="badge">SAP</span>
+        <div class="title-wrap">
+          <p class="talk-title">SAP – Updates SAP Utilities</p>
+          <p class="talk-sub">Business Data Cloud, 2026 Plattform-Vision, Joule, Hinweis: HANA Utilities für EWV nicht relevant</p>
+        </div>
+      </summary>
+      <div class="content">
+        <ul>
+          <li>Beginn: eher Historie und Commitment, dass bei KI-Nutzung im Business nichts schief geht.</li>
+          <li>Beschreibung der SAP Business Data Cloud.</li>
+          <li>2026 soll das Jahr der Plattform aus Applikationen, Daten und AI werden.</li>
+          <li>Self-Service-Agent für Versorgungskunden vorgestellt (für EWV nicht relevant).</li>
+          <li>Ausblick: SAP ohne GUI; Ein- und Ausgaben nur im Zusammenspiel mit Joule.</li>
+          <li>Viele Neuerungen zu HANA Utilities (für EWV nicht interessant, da nicht genutzt).</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <!-- 5) Westnetz Verbandsarbeit -->
+  <div class="card">
+    <details>
+      <summary>
+        <span class="badge">Westnetz</span>
+        <div class="title-wrap">
+          <p class="talk-title">Westnetz – Neues aus der Verbandsarbeit</p>
+          <p class="talk-sub">Marktkommunikation Hub-Technologie, Diskussion EDI@Energy → REST APIs</p>
+        </div>
+      </summary>
+      <div class="content">
+        <ul>
+          <li>Keine interessanten Themen; sehr netzbetreiberlastig.</li>
+          <li>Fokus: Überarbeitung der Marktkommunikation auf Hub-Technologie.</li>
+          <li>Diskussion: API-Standardisierung von EDI@Energy auf REST-API, wenn neue Hub-Kommunikation kommt.</li>
+          <li>Branche hätte gerne REST-APIs.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <!-- 6) WVV LeanIX/Signavio -->
+  <div class="card">
+    <details>
+      <summary>
+        <span class="badge green">WVV</span>
+        <div class="title-wrap">
+          <p class="talk-title">WVV Würzburg – LeanIX / Signavio</p>
+          <p class="talk-sub">Roadmap 2023–2025, Rollen, Portal-Features, Integration Signavio/LeanIX, ServiceNow, Factro</p>
+        </div>
+      </summary>
+      <div class="content">
+        <h3>Aufteilung</h3>
+        <ul>
+          <li>Roadmap</li>
+          <li>SAP Signavio</li>
+          <li>SAP LeanIX</li>
+          <li>Integration</li>
+        </ul>
+
+        <h3>Roadmap</h3>
+        <ul>
+          <li>2023: Projektstart Signavio (einheitliches Prozessmanagement), Beginn Jan 2023, Ende Dez 2023.</li>
+          <li>Module: Collaboration Hub und Process Manager.</li>
+          <li>Hinweis: Organisationsdaten können hier nicht eingefügt werden.</li>
+          <li>Juni 2024: Projektstart LeanIX.</li>
+          <li>Juli 2025: Integration LeanIX und Signavio.</li>
+          <li>September 2025: Go-live LeanIX Application Portal und Workspace.</li>
+          <li>Aktuell: Applikationen werden vervollständigt; Abbildung von Datenobjekten und Projekten in LeanIX wird geprüft.</li>
+        </ul>
+
+        <h3>SAP Signavio</h3>
+        <ul>
+          <li>Hauptziel: Prozessbeschreibungen (~630) und Prozesslandkarten.</li>
+          <li>Eliminierung qualitativer Schwachstellen in Prozessen.</li>
+          <li>Jährliche Prozessvalidierung in Signavio.</li>
+          <li>Rollen: Prozessverantwortlicher, Prozessmanager (Modellierung in Signavio).</li>
+          <li>Integration/Transparenz: Prozesse im Relations Explorer abgebildet.</li>
+        </ul>
+
+        <h3>LeanIX</h3>
+        <ul>
+          <li>Rollen: Application Owner, Product Owner, Key-User.</li>
+          <li>Application Owner übernimmt die Fact-Sheet-Pflege.</li>
+        </ul>
+
+        <h3>Application Portal (Features)</h3>
+        <ul>
+          <li>Business Capability Map und Application Landscape sind verlinkt.</li>
+          <li>An der Application sind Key User verlinkt.</li>
+          <li>Absprung in alle Prozesse, die mit der Applikation verbunden sind.</li>
+          <li>Absprung ins Fact Sheet der Applikation möglich.</li>
+          <li>Neue Bedarfsanforderung kann in ServiceNow erstellt werden.</li>
+        </ul>
+
+        <h3>Integration / Projektmanagement</h3>
+        <ul>
+          <li>Integration LeanIX ↔ Signavio (siehe Foto in Notizen).</li>
+          <li>Factro wird als zentrales Projektmanagement verwendet.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <!-- 7) SAP WalkMe -->
+  <div class="card">
+    <details>
+      <summary>
+        <span class="badge">SAP</span>
+        <div class="title-wrap">
+          <p class="talk-title">SAP – WalkMe</p>
+          <p class="talk-sub">Digital Adoption Platform, Overlays, Medien (Text/Bild/Video), Automatisierung, Event/Challenge</p>
+        </div>
+      </summary>
+      <div class="content">
+        <h3>Kernaussage</h3>
+        <ul>
+          <li>WalkMe soll der Schlüssel zur erfolgreichen Nutzung von Anwendungen sein.</li>
+          <li>WalkMe ist eine Digital Adoption Software / Digital Adoption Platform (DAP).</li>
+        </ul>
+
+        <h3>Funktion</h3>
+        <ul>
+          <li>Overlay leitet Mitarbeitende durch ein System.</li>
+          <li>Overlays können Erklärungen, Bilder und Videos enthalten.</li>
+          <li>WalkMe kann teilweise Automatisierungen übernehmen (Beispiel: 40 Teilschritte → 20).</li>
+        </ul>
+
+        <h3>Sonstiges</h3>
+        <ul>
+          <li>WalkMe Event im Juni mit Erfahrungsberichten aus der Wirtschaft.</li>
+          <li>WalkMe Challenge zum Ausprobieren.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <!-- 8) Diskussionspunkt PPM -->
+  <div class="card">
+    <details>
+      <summary>
+        <span class="badge orange">Diskussion</span>
+        <div class="title-wrap">
+          <p class="talk-title">Diskussionspunkte: Projektportfoliomanagement</p>
+          <p class="talk-sub">Uffective vs. Miro</p>
+        </div>
+      </summary>
+      <div class="content">
+        <ul>
+          <li>Uffective wird im Konzern als Projektportfoliomanagement genutzt.</li>
+          <li>Bei Allgäuer Kollegen wird Projektportfoliomanagement in Miro abgebildet.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <div class="footer-note">
+    Tipp: Du kannst dieses HTML auch in SharePoint als Seite einbinden, sofern Skripte/CSS erlaubt sind.
+    Wenn du willst, mache ich dir eine Version mit Tabs statt Accordion oder mit einem Inhaltsverzeichnis oben.
+  </div>
+</div>
+
+<script>
+  function openAll(){
+    document.querySelectorAll('details').forEach(d => d.open = true);
+  }
+  function closeAll(){
+    document.querySelectorAll('details').forEach(d => d.open = false);
+  }
+</script>
+
+</body>
+</html>
